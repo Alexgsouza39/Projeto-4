@@ -104,16 +104,16 @@ class App(tk.Tk):
         except Exception:
             pass
         default_font = ("Segoe UI", 10, 'italic', 'normal')
-        style.configure('.', font=default_font)
-        style.configure('Treeview', rowheight=22, font=default_font)
+        style.configure('.', font=("Segoe UI", 9, 'normal'), background="#d7e6ff", anchor='center', padding=6)
+        style.configure('Treeview', rowheight=30, font=("Segoe UI", 9, 'normal'))
         style.configure('Treeview.Heading', font=("Segoe UI", 11, 'bold'))
         style.configure('Accent.TButton', font=("Segoe UI", 8, 'normal'), anchor='center', padding=6)
-        style.configure('Card.TLabelframe', font=("Segoe UI", 15, 'italic'), background="#323131", padding=8,)
-        style.configure('TLabel', font=("Segoe UI", 9, 'normal'), background="#b0b0cf", anchor='center', padding=6)
+        style.configure('Card.TLabelframe', font=("Segoe UI", 15, 'italic'), background="#242424", borderwidth=10, relief="solid", padding=10)
+        style.configure('TLabel', font=("Segoe UI", 9, 'normal'), background="#e3edfe", anchor='center', padding=6)
 
         self.title("Relatório Taxas de Produção Tinturaria")
         self.geometry("1100x720")
-        self.configure(padx=8, pady=8, bg="#dbcf88")
+        self.configure(padx=8, pady=8, bg="#faf6df")
 
         self._build_inputs()
         self._build_machines_frame()
